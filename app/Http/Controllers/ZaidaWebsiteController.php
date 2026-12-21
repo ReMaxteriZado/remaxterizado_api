@@ -13,7 +13,7 @@ class ZaidaWebsiteController extends Controller
     {
         try {
             // Send the welcome email
-            Notification::route('mail', 'zaidaonly@gmail.com')->notify(new ContactForm($request->all()));
+            Notification::route('mail', 'alejandroepx@gmail.com')->notify(new ContactForm($request->all()));
 
             // Return a response indicating the email has been sent
             return response()->json(['message' => 'Welcome email sent'], 200);
